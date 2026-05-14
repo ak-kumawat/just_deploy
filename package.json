@@ -1,0 +1,23 @@
+{
+  "name": "chaiaurbackend",
+  "version": "1.0.0",
+  "description": "a small backend deploy",
+  "keywords": [
+    "node",
+    "chai",
+    "ajay"
+  ],
+  "license": "ISC",
+  "author": "Ajay kumar kumawat",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "dotenv-cli": "^11.0.0",
+    "env": "^0.0.2",
+    "express": "^5.2.1"
+  }
+}
